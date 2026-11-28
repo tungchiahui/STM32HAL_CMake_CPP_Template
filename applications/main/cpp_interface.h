@@ -1,5 +1,4 @@
-#ifndef CPP_INTERFACE_H
-#define CPP_INTERFACE_H
+#pragma once
 
 #ifdef __cplusplus
 extern "C" {
@@ -14,4 +13,3 @@ void cpp_main(void);
 }
 #endif
 
-#endif

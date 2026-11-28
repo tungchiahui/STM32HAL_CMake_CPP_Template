@@ -1,7 +1,6 @@
-#ifndef BSP_DELAY_HPP
-#define BSP_DELAY_HPP
+#pragma once
 
-#include <stdint.h>
+#include "common/struct_typedef.h"
 
 // 仅供 C++ 使用；sysclk 是以 MHz 为单位的 CPU 时钟频率。
 class BSP_Delay
@@ -31,5 +30,3 @@ public:
 };
 
 extern BSP_Delay bsp_delay;
-
-#endif
